@@ -1,0 +1,769 @@
+/* =========================
+   THE WORLD RECORD
+   MAIN STYLESHEET
+========================= */
+
+:root {
+    --paper: #f7f5ef;
+    --white: #ffffff;
+    --ink: #222321;
+    --muted: #77766f;
+    --burgundy: #762e38;
+    --line: #dedbd2;
+    --dark: #242421;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--paper);
+    color: var(--ink);
+    font-family: 'DM Sans', sans-serif;
+    line-height: 1.6;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+img {
+    display: block;
+    width: 100%;
+    object-fit: cover;
+}
+
+/* TOP BAR */
+
+.top-bar {
+    background: var(--burgundy);
+    color: white;
+    text-align: center;
+    padding: 9px 15px;
+    font-size: 10px;
+    letter-spacing: 2px;
+    font-weight: 600;
+}
+
+/* HEADER */
+
+.header {
+    background: var(--paper);
+    padding: 20px 7% 0;
+}
+
+.header-top {
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid var(--line);
+    padding-bottom: 12px;
+    color: var(--muted);
+    font-size: 9px;
+    letter-spacing: 1.3px;
+}
+
+.brand {
+    text-align: center;
+    padding: 27px 0 25px;
+}
+
+.brand h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(36px, 6vw, 64px);
+    font-weight: 700;
+    letter-spacing: -2px;
+    line-height: 1.1;
+}
+
+.brand h1 span {
+    color: var(--burgundy);
+}
+
+.brand p {
+    font-size: 9px;
+    letter-spacing: 3px;
+    color: var(--muted);
+    margin-top: 10px;
+}
+
+.navigation {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 32px;
+    border-top: 1px solid var(--line);
+    border-bottom: 1px solid var(--line);
+    padding: 15px 0;
+}
+
+.navigation a {
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    transition: color 0.2s;
+}
+
+.navigation a:hover {
+    color: var(--burgundy);
+}
+
+/* GENERAL SECTIONS */
+
+section {
+    padding: 75px 8%;
+}
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid var(--ink);
+    padding-bottom: 12px;
+    margin-bottom: 30px;
+    font-size: 10px;
+    letter-spacing: 1.5px;
+    font-weight: 700;
+}
+
+.section-title {
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+    border-bottom: 1px solid var(--line);
+    padding-bottom: 20px;
+    margin-bottom: 35px;
+}
+
+.eyebrow {
+    color: var(--burgundy);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.section-title h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 38px;
+    font-weight: 500;
+    margin-top: 5px;
+}
+
+.section-number {
+    font-size: 10px;
+    letter-spacing: 1px;
+    color: var(--muted);
+}
+
+/* IMAGE PLACEHOLDERS */
+
+.image-placeholder {
+    width: 100%;
+    height: 100%;
+    min-height: 180px;
+    background: #e9e5dc;
+    border: 1px dashed #b9b2a6;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    text-align: center;
+    color: #827c71;
+    font-size: 10px;
+    letter-spacing: 2px;
+    font-weight: 600;
+}
+
+.featured-image,
+.story-image,
+.history-image,
+.relations-image,
+.human-rights-image,
+.archive-image {
+    overflow: hidden;
+}
+
+.category {
+    display: inline-block;
+    color: var(--burgundy);
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1.7px;
+    margin: 18px 0 10px;
+}
+
+/* FEATURED STORY */
+
+.featured-section {
+    padding-top: 55px;
+}
+
+.featured-grid {
+    display: grid;
+    grid-template-columns: 1.35fr 0.85fr;
+    gap: 45px;
+    align-items: center;
+}
+
+.featured-image {
+    height: 440px;
+}
+
+.featured-content {
+    padding: 15px 0;
+}
+
+.featured-content h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(36px, 4vw, 54px);
+    line-height: 1.13;
+    font-weight: 500;
+    margin: 5px 0 20px;
+}
+
+.featured-content p {
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.9;
+    max-width: 420px;
+}
+
+.article-meta {
+    color: var(--muted);
+    font-size: 9px;
+    letter-spacing: 1.5px;
+    margin: 25px 0;
+}
+
+.read-link,
+.light-link {
+    display: inline-block;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.4px;
+    border-bottom: 1px solid var(--burgundy);
+    padding-bottom: 7px;
+    color: var(--burgundy);
+    transition: opacity 0.2s;
+}
+
+.read-link:hover,
+.light-link:hover {
+    opacity: 0.6;
+}
+
+/* LATEST STORIES */
+
+.latest-section {
+    background: var(--white);
+}
+
+.story-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+}
+
+.story-image {
+    height: 230px;
+}
+
+.story-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 23px;
+    line-height: 1.3;
+    font-weight: 500;
+    margin: 5px 0 12px;
+}
+
+.story-card p {
+    color: var(--muted);
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+.story-date {
+    display: block;
+    color: var(--muted);
+    font-size: 9px;
+    letter-spacing: 1px;
+    margin-top: 20px;
+    border-top: 1px solid var(--line);
+    padding-top: 12px;
+}
+
+/* HISTORY */
+
+.history-section {
+    display: grid;
+    grid-template-columns: 1fr 0.8fr;
+    gap: 65px;
+    align-items: center;
+}
+
+.history-image {
+    height: 390px;
+}
+
+.history-content h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 43px;
+    line-height: 1.2;
+    font-weight: 500;
+    margin-bottom: 20px;
+}
+
+.history-content p {
+    font-size: 13px;
+    line-height: 1.9;
+    color: var(--muted);
+    margin-bottom: 25px;
+}
+
+/* INTERNATIONAL RELATIONS */
+
+.relations-section {
+    background: var(--white);
+}
+
+.relations-grid {
+    display: grid;
+    grid-template-columns: 1.25fr 0.75fr;
+    gap: 55px;
+}
+
+.relations-image {
+    height: 340px;
+}
+
+.relations-main h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 29px;
+    font-weight: 500;
+    line-height: 1.3;
+    margin-bottom: 12px;
+}
+
+.relations-main p,
+.side-story p {
+    color: var(--muted);
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+.side-story {
+    display: flex;
+    gap: 20px;
+    padding: 20px 0;
+    border-bottom: 1px solid var(--line);
+}
+
+.side-number {
+    font-family: 'Playfair Display', serif;
+    color: var(--burgundy);
+    font-size: 27px;
+}
+
+.side-story .category {
+    margin-top: 0;
+}
+
+.side-story h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 21px;
+    font-weight: 500;
+    line-height: 1.3;
+    margin-bottom: 8px;
+}
+
+/* HUMAN RIGHTS */
+
+.human-rights-section {
+    background: var(--dark);
+    color: white;
+    display: grid;
+    grid-template-columns: 1fr 0.8fr;
+    gap: 60px;
+    align-items: center;
+}
+
+.human-rights-image {
+    height: 380px;
+}
+
+.human-rights-content .category {
+    color: #d9a2a5;
+}
+
+.human-rights-content h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 45px;
+    font-weight: 500;
+    line-height: 1.2;
+    margin: 10px 0 20px;
+}
+
+.human-rights-content p {
+    font-size: 13px;
+    color: #c5c3bc;
+    line-height: 1.9;
+    margin-bottom: 25px;
+}
+
+.light-link {
+    color: #e6b9bb;
+    border-color: #e6b9bb;
+}
+
+/* RESEARCH */
+
+.research-section {
+    background: var(--paper);
+}
+
+.research-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.research-card {
+    background: var(--white);
+    border: 1px solid var(--line);
+    padding: 30px 25px;
+    min-height: 250px;
+    display: flex;
+    flex-direction: column;
+}
+
+.research-label {
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    color: var(--burgundy);
+}
+
+.research-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 23px;
+    font-weight: 500;
+    line-height: 1.3;
+    margin: 18px 0 12px;
+}
+
+.research-card p {
+    font-size: 12px;
+    line-height: 1.8;
+    color: var(--muted);
+}
+
+.research-index {
+    margin-top: auto;
+    padding-top: 25px;
+    font-size: 9px;
+    letter-spacing: 1px;
+    color: var(--muted);
+}
+
+/* ARCHIVE */
+
+.archive-section {
+    background: #eeeae1;
+    display: grid;
+    grid-template-columns: 1fr 0.85fr;
+    gap: 60px;
+    align-items: center;
+}
+
+.archive-content h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 43px;
+    font-weight: 500;
+    line-height: 1.2;
+    margin: 12px 0 20px;
+}
+
+.archive-content p {
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+.archive-image {
+    height: 340px;
+}
+
+.archive-categories {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 9px;
+    margin-top: 25px;
+}
+
+.archive-categories span {
+    border: 1px solid #c8c2b6;
+    padding: 8px 12px;
+    font-size: 9px;
+    letter-spacing: 0.7px;
+}
+
+/* EDITORIAL PRINCIPLES */
+
+.principles-section {
+    text-align: center;
+    background: var(--white);
+}
+
+.principles-section > h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 40px;
+    font-weight: 500;
+    margin: 10px 0 45px;
+}
+
+.principles-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+    text-align: left;
+}
+
+.principles-grid > div {
+    border-top: 1px solid var(--line);
+    padding-top: 20px;
+}
+
+.principles-grid span {
+    color: var(--burgundy);
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.principles-grid h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 25px;
+    font-weight: 500;
+    margin: 12px 0;
+}
+
+.principles-grid p {
+    font-size: 12px;
+    color: var(--muted);
+    line-height: 1.8;
+}
+
+/* FOOTER */
+
+.footer {
+    background: var(--dark);
+    color: white;
+    padding: 55px 8% 25px;
+}
+
+.footer-brand {
+    text-align: center;
+}
+
+.footer-brand h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 35px;
+    letter-spacing: -1px;
+}
+
+.footer-brand h2 span {
+    color: #c88b91;
+}
+
+.footer-brand p {
+    color: #aaa9a1;
+    font-size: 11px;
+    margin-top: 10px;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin: 35px 0;
+}
+
+.footer-links a {
+    font-size: 9px;
+    letter-spacing: 1px;
+    color: #d0cec7;
+}
+
+.footer-links a:hover {
+    color: #d9a2a5;
+}
+
+.footer-bottom {
+    border-top: 1px solid #454541;
+    border-bottom: 1px solid #454541;
+    padding: 18px 0;
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    color: #aaa9a1;
+    font-size: 9px;
+    letter-spacing: 1px;
+}
+
+.fictional-note {
+    text-align: center;
+    color: #85847e;
+    font-size: 9px;
+    margin-top: 22px;
+    line-height: 1.8;
+}
+
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+@media (max-width: 850px) {
+
+    section {
+        padding: 55px 6%;
+    }
+
+    .navigation {
+        gap: 18px;
+    }
+
+    .featured-grid,
+    .history-section,
+    .relations-grid,
+    .human-rights-section,
+    .archive-section {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .featured-image {
+        height: 330px;
+    }
+
+    .history-image,
+    .human-rights-image {
+        height: 320px;
+    }
+
+    .relations-image {
+        height: 280px;
+    }
+
+    .archive-image {
+        height: 280px;
+    }
+
+    .story-grid,
+    .research-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .principles-grid {
+        gap: 20px;
+    }
+}
+
+@media (max-width: 550px) {
+
+    .header {
+        padding-left: 5%;
+        padding-right: 5%;
+    }
+
+    .header-top {
+        font-size: 7px;
+    }
+
+    .header-top span:nth-child(2) {
+        display: none;
+    }
+
+    .brand h1 {
+        font-size: 36px;
+    }
+
+    .brand p {
+        font-size: 7px;
+        letter-spacing: 1.5px;
+    }
+
+    .navigation {
+        gap: 14px;
+        padding: 15px 5px;
+    }
+
+    .navigation a {
+        font-size: 8px;
+    }
+
+    .section-title h2 {
+        font-size: 30px;
+    }
+
+    .section-number {
+        font-size: 8px;
+    }
+
+    .featured-image {
+        height: 240px;
+    }
+
+    .featured-content h2 {
+        font-size: 37px;
+    }
+
+    .story-grid,
+    .research-grid,
+    .principles-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .story-image {
+        height: 220px;
+    }
+
+    .history-content h2,
+    .human-rights-content h2,
+    .archive-content h2 {
+        font-size: 36px;
+    }
+
+    .human-rights-image {
+        height: 240px;
+    }
+
+    .principles-section > h2 {
+        font-size: 33px;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .footer-links {
+        gap: 15px;
+    }
+}
+.featured-image img,
+.story-image img,
+.history-image img,
+.relations-image img,
+.human-rights-image img,
+.archive-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
